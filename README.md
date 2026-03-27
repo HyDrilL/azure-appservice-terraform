@@ -31,14 +31,23 @@ I built this lab to strengthen my hands-on DevOps and cloud engineering skills u
 - `versions.tf` - Terraform and provider version requirements
 - `provider.tf` - Azure provider configuration
 - `variables.tf` - Input variables
-- `terraform.tfvars` - Environment-specific values
+- `terraform.tfvars.example` - Example variables file
 - `main.tf` - Main infrastructure resources
 - `outputs.tf` - Useful deployment outputs
+
+## Architecture:
+
+- Internet client
+- Access restriction on App Service
+- Linux Web App
+- VNet integration
+- Delegated subnet inside VNet
+- Supporting resource group and storage account
 
 ## How to use
 
 1. Authenticate to Azure
-2. Update `terraform.tfvars` with your allowed public IP
+2. Copy `terraform.tfvars.example` to `terraform.tfvars` and update it with your allowed public IP
 3. Run:
 
 ```bash
